@@ -1,0 +1,155 @@
+/* Header */
+
+#header h1 {
+   color:azure;
+   font-size:48px;
+   background-color:darkslateblue;
+   border-radius: 15px;
+   font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+#header {
+    font-size:12px;
+    font-family:Arial, Helvetica, sans-serif;
+    margin-top: 5px;
+    text-align: center;
+}
+#header img {
+    border: 2px solid rgba(0, 0, 0, 0.5);
+    border-radius: 25px;
+    margin: 10px
+}
+#header ul {
+    list-style: none;
+    padding-left: 0;
+}
+#header ul li {
+    display: inline-block;
+    margin: 0 20px;
+}
+#header a {
+    color:#505050;
+}
+body {
+    background-color:rgb(182, 176, 212);
+    color:#505050;
+}
+hr{
+      border: none;
+      border-radius:5px;
+      height: 5px;
+      background-image: linear-gradient(to right, rgb(124, 67, 177), rgb(58, 24, 90), rgb(0, 0, 0));
+    }
+h2{
+    margin-bottom: 0px;
+}
+
+    
+
+
+/* ABOUT */
+
+#about {
+    background-color:darkslateblue;
+    color:aliceblue;
+    border-radius: 10px;
+    padding: 5px 15px;
+    margin: 5px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+/* Experience */
+
+#experience {
+    background-color:darkslateblue;
+    color:aliceblue;
+    border-radius: 10px;
+    padding: 5px 15px;
+    margin: 5px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+/* Education */
+
+#education {
+    background-color:darkslateblue;
+    color:aliceblue;
+    border-radius: 10px;
+    padding: 5px 15px;
+    margin: 5px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+#experience .single-exp>li{
+    font-size: 20px;
+    font-variant: small-caps;
+}
+
+#experience .single-exp div {
+    text-align: right;
+    font-size: 14px;
+
+}
+
+/* Projects */
+
+#projects {
+    background-color:darkslateblue;
+    color:aliceblue;
+    border-radius: 10px;
+    padding: 5px 15px;
+    margin: 5px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+}
+#projects h2{
+    text-align:left;
+}
+
+#projects .project{
+    display:inline-block;
+    width: 200px;
+    height: 200px;
+    background-color:rgba(240, 248, 255, 0.30);
+    border: 1px solid black;
+    border-radius: 15px;
+    margin: 5px 15px;
+    font-size: 20px;
+    box-sizing: border-box;
+    padding: 80px 0px;
+   
+}
+
+#projects a{
+    color:aliceblue;
+}
+
+#projects a:hover{
+    color:rgb(124, 67, 177);
+}
+
+
+#projects .project:hover{
+    background-color: rgba(240, 248, 255, 0.60);
+    color:rgb(124, 67, 177);
+}
+
+
+/* Skills */
+
+#skills {
+    background-color:darkslateblue;
+    color:aliceblue;
+    border-radius: 10px;
+    padding: 5px 15px;
+    margin: 5px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+#skills .slider{
+    appearance: none;
+    background: linear-gradient(to right, rgb(124, 67, 177), rgb(58, 24, 90), rgb(0, 0, 0));
+    opacity: 0.7;
+    border: 1px solid white;
+    border-radius: 10px;
+    height: 8px;
+    
+}
